@@ -1,29 +1,47 @@
 body {
     font-family: sans-serif;
+    margin: 0;
 }
-
-body {
-    font-family: sans-serif;
-}
-
-
 
 header{
 text-align: center;
+background-color: gold;
+padding: 25px 0;
 }
 
+.about{
+    padding: 5px 50px;    
+}
+
+.about-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-content p{
+    width: 500px;
+    font-size: 20px;
+    margin-right: 35px;
+}
 
 .nav-link{
     text-decoration: none;
     color: black;
     margin: 0 35px;
+    font-size: 20px;
 }
 
+.nav-link:hover{
+    border: 1px solid #573691;
+    background-color: #573691;
+    border-radius: 15px;
+    color: white;
+    padding: 5px;
+}
 
 h1{
 text-align: center;
-
-
 }
 
 
@@ -32,17 +50,29 @@ text-align: center;
 display: flex;
 justify-content: space-around;
 align-items: center;
-
-
-
-
-
 }
 
 .product img{
     border-radius: 50%;
+    height: 220px;
+    width: 250px;
 }
 
+.desc{
+    height: 210px;
+}
+
+.price{
+    font-weight: 600;
+    width: fit-content;
+    padding: 3px;
+}
+
+.price:hover{
+    border: 1px solid gold;
+    background-color: gold;
+    border-radius: 15px;
+}
 
 .p footer{
 width: 200px;
@@ -54,9 +84,7 @@ height: 200px;
 
 main{
 background-color: #573691;
-
-
-
+padding: 5px;
 }
 
 p{
@@ -66,7 +94,7 @@ color: #000;
 
 }
 
-review{
+.review{
 display: flex;
 align-items: center;
 justify-content: center;
@@ -79,16 +107,33 @@ gap:30px;
     margin-left: 30px;
 }
 
+.location{
+    text-align: center;
+    padding: 15px 0; 
+}
 
+.location h2:last-child{
+    margin-bottom: 0;
+}
 
 footer{
 display: flex;
 align-items: center;
+justify-content: space-around;
 gap:30px;
+padding: 0 50px;
 background: #c4c4c4;
 height: 185px;
+}
 
+.socials{
+    text-align: center;
+}
 
+.socials img{
+    margin-right: 5px;
+    height: 60px;
+    width: 65px;
 }
 
 .tel{
@@ -104,10 +149,6 @@ display: flex;
 justify-content: space-around;
 gap:15px;
 flex-wrap: wrap;
-
-
-
-
 }
 
 
@@ -119,6 +160,5 @@ width: 450px;
 
 .review{
 text-align: center;
-
 
 }
